@@ -1,0 +1,29 @@
+{
+  "intents": [
+    {
+      "tag": "greet",
+      "patterns": ["hi", "hello", "hey", "good morning"],
+      "responses": ["Hello! ", "Hey there! How can I help you?"]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["bye", "see you", "goodbye"],
+      "responses": ["Goodbye!", "See you later "]
+    },
+    {
+      "tag": "thanks",
+      "patterns": ["thanks", "thank you", "thx"],
+      "responses": ["You're welcome!", "No problem "]
+    },
+    {
+      "tag": "time",
+      "patterns": ["what time is it", "current time", "tell me the time"],
+      "responses": ["It's {time} right now."]
+    },
+    {
+      "tag": "fallback",
+      "patterns": [],
+      "responses": ["Sorry, I didn’t understand that. Can you rephrase?"]
+    }
+  ]
+}
